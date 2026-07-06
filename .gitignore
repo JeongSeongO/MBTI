@@ -1,0 +1,13 @@
+# System Files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

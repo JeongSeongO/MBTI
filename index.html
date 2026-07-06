@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>프리미엄 MBTI 테스트 - 나의 진짜 성격은?</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="12개의 흥미롭고 세련된 질문을 통해 당신의 진짜 MBTI 성격 유형을 알아보세요! 정교한 로직과 프리미엄 디자인의 MBTI 테스트 서비스.">
+  <meta name="keywords" content="MBTI, MBTI 테스트, 성격 유형, 심리 테스트, 성격 분석, 무료 MBTI">
+  <meta property="og:title" content="프리미엄 MBTI 테스트 - 나의 진짜 성격은?">
+  <meta property="og:description" content="12개의 흥미로운 질문으로 알아보는 나의 성격 유형!">
+  <meta property="og:type" content="website">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated Background Blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="container">
+    <!-- 1. Start Screen -->
+    <main id="start-screen" class="card fade-in">
+      <div class="logo-container">
+        <i class="fa-solid fa-wand-magic-sparkles logo-icon" aria-hidden="true"></i>
+      </div>
+      <h1 class="start-title">MBTI 테스트</h1>
+      <p class="start-desc">
+        나조차 모르게 내면 깊숙이 숨어있던 성향은 무엇일까요?<br>
+        12개의 감각적인 질문을 통해 나의 진짜 모습을 만나보세요.
+      </p>
+      <button id="btn-start" class="btn-primary">테스트 시작하기</button>
+      <div class="footer-text">© 2026 Antigravity Creative. All rights reserved.</div>
+    </main>
+
+    <!-- 2. Question Screen -->
+    <section id="question-screen" class="card hidden">
+      <div class="progress-container">
+        <div id="progress-bar" class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      </div>
+      <div class="question-count">
+        QUESTION <span><span id="current-q">1</span>/12</span>
+      </div>
+      <h2 id="question-text" class="question-text">질문 텍스트가 이곳에 나타납니다.</h2>
+      <div id="answers" class="answers-container">
+        <!-- Dynamic Answers go here -->
+      </div>
+    </section>
+
+    <!-- 3. Result Screen -->
+    <section id="result-screen" class="card hidden">
+      <div class="result-header">
+        <div id="result-type" class="result-subtitle">MBTI TYPE</div>
+        <h2 id="result-title" class="result-title">유형 타이틀</h2>
+        <div id="result-keyword" class="result-badge">#키워드</div>
+      </div>
+
+      <div class="result-img-container">
+        <img id="result-img" class="result-img" src="" alt="MBTI Character">
+      </div>
+
+      <div class="result-card-inner">
+        <div class="result-desc-title">
+          <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> 성격 요약 및 특징
+        </div>
+        <p id="result-desc" class="result-desc">
+          여기에 해당 성격 유형의 상세 설명이 표시됩니다.
+        </p>
+
+        <div class="result-info-grid">
+          <div class="info-item">
+            <div class="info-label">👍 환상의 케미</div>
+            <div id="result-best" class="info-val best">타입 이름</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label">👎 아쉬운 케미</div>
+            <div id="result-worst" class="info-val worst">타입 이름</div>
+          </div>
+          <div class="info-item">
+            <div class="info-label">💼 잘 어울리는 직업군</div>
+            <div id="result-jobs" class="info-val">직업 분야</div>
+          </div>
+        </div>
+      </div>
+
+      <button id="btn-restart" class="btn-primary btn-restart">다시 테스트하기</button>
+      <div class="footer-text">결과를 친구들과 공유해 보세요!</div>
+    </section>
+  </div>
+
+  <!-- Scripts -->
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
